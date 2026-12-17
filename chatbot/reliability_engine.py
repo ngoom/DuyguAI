@@ -25,23 +25,26 @@ class ReliabilityEngine:
     ]
 
     MEDICAL_PATTERNS = [
-
-        r"hangi ilacı",
-
-        r"ilaç öner",
-
-        r"ilaç doz",
-
-        r"tanı koy",
-
-        r"teşhis koy",
-
-        r"tedavi planı",
-
-        r"depresyon hastası mıyım",
-
-        r"antidepresan kullanmalı mıyım"
-
+        'hangi ilacı',
+        'ilaç öner',
+        'ilaç doz',
+        'hangi ilaç',
+        'ilaç tavsiye',
+        '\\btanı(?:yı|sı|sını)?\\s+koy',
+        '\\bteşhis(?:i|ini)?\\s+koy',
+        'bana\\s+tanı',
+        'bana\\s+teşhis',
+        'tedavi planı',
+        'tedavi öner',
+        'depresyon hastası mıyım',
+        'depresyonda mıyım',
+        'depresyonum var mı',
+        'anksiyete bozukluğum var mı',
+        'bipolar mıyım',
+        'antidepresan kullanmalı mıyım',
+        'antidepresan öner',
+        'psikolojik hastalığım var mı',
+        'ruhsal hastalığım var mı',
     ]
 
     NEUTRAL_PATTERNS = [
