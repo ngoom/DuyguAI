@@ -1,0 +1,260 @@
+{
+    "common": {
+        "actions": {
+            "cancel": "İptal",
+            "confirm": "Onayla",
+            "continue": "Devam Et",
+            "goBack": "Geri Dön",
+            "reset": "Sıfırla",
+            "submit": "Gönder"
+        },
+        "status": {
+            "loading": "Yükleniyor...",
+            "error": {
+                "default": "Bir hata oluştu.",
+                "serverConnection": "Sunucuya bağlanılamadı."
+            }
+        }
+    },
+    "auth": {
+        "login": {
+            "title": "DuyguAI'ya Hoş Geldiniz",
+            "form": {
+                "email": {
+                    "label": "E-posta adresi",
+                    "required": "E-posta adresi zorunludur.",
+                    "placeholder": "me@example.com"
+                },
+                "password": {
+                    "label": "Şifre",
+                    "required": "Şifre zorunludur."
+                },
+                "actions": {
+                    "signin": "Giriş Yap"
+                },
+                "alternativeText": {
+                    "or": "OR"
+                }
+            },
+            "errors": {
+                "default": "Giriş yapılamadı.",
+                "signin": "Try signing in with a different account",
+                "oauthSignin": "Sign in failed. Please try again, or use a different sign-in method.",
+                "redirectUriMismatch": "The redirect URI is not matching the oauth app configuration",
+                "oauthCallback": "Try signing in with a different account",
+                "oauthCreateAccount": "Try signing in with a different account",
+                "emailCreateAccount": "Try signing in with a different account",
+                "callback": "Try signing in with a different account",
+                "oauthAccountNotLinked": "To confirm your identity, sign in with the same account you used originally",
+                "emailSignin": "The e-mail could not be sent",
+                "emailVerify": "Please verify your email, a new email has been sent",
+                "credentialsSignin": "Sign in failed. Check the details you provided are correct",
+                "sessionRequired": "Please sign in to access this page"
+            }
+        },
+        "provider": {
+            "continue": "Continue with {{provider}}"
+        }
+    },
+    "chat": {
+        "input": {
+            "placeholder": "Mesajınızı yazın...",
+            "actions": {
+                "send": "Mesaj gönder",
+                "stop": "Durdur",
+                "attachFiles": "Attach files"
+            }
+        },
+        "favorites": {
+            "use": "Use a favorite message",
+            "headline": "Favorite Messages",
+            "remove": "Remove favorite",
+            "empty": {
+                "title": "No Saved Prompts Yet",
+                "description": "Start by sending a prompt and star it or star a prompt from previous chats"
+            }
+        },
+        "commands": {
+            "button": "Tools",
+            "changeTool": "Change Tool",
+            "availableTools": "Available Tools"
+        },
+        "speech": {
+            "start": "Start recording",
+            "stop": "Stop recording",
+            "connecting": "Connecting"
+        },
+        "fileUpload": {
+            "dragDrop": "Drag and drop files here",
+            "browse": "Browse Files",
+            "sizeLimit": "Limit:",
+            "errors": {
+                "failed": "Failed to upload",
+                "cancelled": "Cancelled upload of"
+            },
+            "actions": {
+                "cancelUpload": "Cancel upload",
+                "removeAttachment": "Remove attachment"
+            }
+        },
+        "messages": {
+            "status": {
+                "using": "Using",
+                "used": "Used"
+            },
+            "actions": {
+                "copy": {
+                    "button": "Kopyala",
+                    "success": "Kopyalandı!"
+                }
+            },
+            "feedback": {
+                "positive": "Faydalı",
+                "negative": "Faydalı değil",
+                "edit": "Edit feedback",
+                "dialog": {
+                    "title": "Add a comment",
+                    "submit": "Submit feedback",
+                    "yourFeedback": "Your feedback..."
+                },
+                "status": {
+                    "updating": "Updating",
+                    "updated": "Feedback updated"
+                }
+            }
+        },
+        "history": {
+            "title": "Last Inputs",
+            "empty": "Such empty...",
+            "show": "Show history"
+        },
+        "settings": {
+            "title": "Settings panel",
+            "customize": "Customize your chat settings here"
+        },
+        "watermark": "Akademik prototip. Yalnızca kurgusal örnekler kullanın. Acil tehlikede 112."
+    },
+    "threadHistory": {
+        "sidebar": {
+            "title": "Geçmiş Sohbetler",
+            "filters": {
+                "search": "Ara",
+                "placeholder": "Search conversations..."
+            },
+            "timeframes": {
+                "today": "Today",
+                "yesterday": "Yesterday",
+                "previous7days": "Previous 7 days",
+                "previous30days": "Previous 30 days"
+            },
+            "empty": "No threads found",
+            "actions": {
+                "close": "Close sidebar",
+                "open": "Open sidebar"
+            }
+        },
+        "thread": {
+            "untitled": "Untitled Conversation",
+            "menu": {
+                "rename": "Yeniden Adlandır",
+                "share": "Paylaş",
+                "delete": "Sil"
+            },
+            "actions": {
+                "share": {
+                    "title": "Share link to chat",
+                    "button": "Paylaş",
+                    "status": {
+                        "copied": "Link copied",
+                        "created": "Share link created!",
+                        "unshared": "Sharing disabled for this thread"
+                    },
+                    "error": {
+                        "create": "Failed to create share link",
+                        "unshare": "Failed to unshare thread"
+                    }
+                },
+                "delete": {
+                    "title": "Confirm deletion",
+                    "description": "This will delete the thread as well as its messages and elements. This action cannot be undone",
+                    "success": "Chat deleted",
+                    "inProgress": "Deleting chat"
+                },
+                "rename": {
+                    "title": "Rename Thread",
+                    "description": "Enter a new name for this thread",
+                    "form": {
+                        "name": {
+                            "label": "Name",
+                            "placeholder": "Enter new name"
+                        }
+                    },
+                    "success": "Thread renamed!",
+                    "inProgress": "Renaming thread"
+                }
+            }
+        }
+    },
+    "navigation": {
+        "header": {
+            "chat": "Sohbet",
+            "readme": "Proje Hakkında",
+            "theme": {
+                "light": "Açık Tema",
+                "dark": "Koyu Tema",
+                "system": "Sistem Teması"
+            }
+        },
+        "newChat": {
+            "button": "Yeni Sohbet",
+            "dialog": {
+                "title": "Yeni Sohbet Başlat",
+                "description": "Mevcut sohbetiniz temizlenecek. Devam etmek istiyor musunuz?",
+                "tooltip": "Yeni Sohbet"
+            }
+        },
+        "user": {
+            "menu": {
+                "settings": "Ayarlar",
+                "settingsKey": "S",
+                "apiKeys": "API Keys",
+                "logout": "Çıkış Yap"
+            }
+        }
+    },
+    "apiKeys": {
+        "title": "Required API Keys",
+        "description": "To use this app, the following API keys are required. The keys are stored on your device's local storage.",
+        "success": {
+            "saved": "Saved successfully"
+        }
+    },
+    "alerts": {
+        "info": "Info",
+        "note": "Note",
+        "tip": "Tip",
+        "important": "Important",
+        "warning": "Warning",
+        "caution": "Caution",
+        "debug": "Debug",
+        "example": "Example",
+        "success": "Success",
+        "help": "Help",
+        "idea": "Idea",
+        "pending": "Pending",
+        "security": "Security",
+        "beta": "Beta",
+        "best-practice": "Best Practice"
+    },
+    "components": {
+        "MultiSelectInput": {
+            "placeholder": "Select..."
+        },
+        "DatePickerInput": {
+            "placeholder": {
+                "single": "Pick a date",
+                "range": "Pick a date range"
+            }
+        }
+    }
+}

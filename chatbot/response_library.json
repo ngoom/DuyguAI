@@ -1,0 +1,89 @@
+{
+    "Mutluluk": [
+        "Bu deneyim sana iyi gelmiş gibi görünüyor. Bugünün en güzel anı neydi?",
+        "Güzel bir şey yaşamış olabilirsin. İstersen bunun hakkında biraz daha konuşabiliriz.",
+        "Bu olumlu deneyimde senin için en anlamlı olan şey neydi?",
+        "Sana iyi gelen şeyleri fark etmek güzel olabilir. Bu duyguyu neyin desteklediğini düşünüyorsun?"
+    ],
+    "Üzüntü": [
+        "Bu durum senin için zor olabilir. İstersen seni en çok etkileyen şeyi konuşabiliriz.",
+        "Böyle bir deneyim yaşamak yorucu olabilir. Şu anda sana neyin iyi gelebileceğini düşünüyorsun?",
+        "Üzüntü hissettiğini düşünüyorum, ama seni doğru anlamak isterim. Biraz daha anlatmak ister misin?",
+        "Her şeyi hemen çözmek zorunda değilsin. Güvendiğin biriyle konuşmak sana yardımcı olabilir mi?"
+    ],
+    "Korku": [
+        "Belirsizlik bazen zorlayıcı olabilir. Seni en çok endişelendiren şey nedir?",
+        "Bu durumun seni korkutuyor olması mümkün. Şu anda kontrol edebildiğin küçük bir şey var mı?",
+        "İstersen seni endişelendiren konuyu adım adım konuşabiliriz.",
+        "Kendini hazır hissettiğinde, bu korkunun ne zaman başladığını anlatabilirsin."
+    ],
+    "Öfke": [
+        "Bu durum seni öfkelendirmiş olabilir. Sence en rahatsız edici kısmı neydi?",
+        "Yaşadığın olayın seni nasıl etkilediğini anlamak isterim. Ne oldu?",
+        "Biraz ara vermek ve düşüncelerini toparlamak faydalı olabilir. Şu anda neye ihtiyacın var?",
+        "Bu duyguyu yargılamadan konuşabiliriz. Hangi durum seni böyle hissettirdi?"
+    ],
+    "Minnet": [
+        "Bu deneyimin senin için değerli olduğu anlaşılıyor. Seni en çok ne etkiledi?",
+        "Birinin desteğini hissetmek anlamlı olabilir. Bu desteğin sana nasıl katkısı oldu?",
+        "Bu güzel deneyimi paylaşmak ister misin? Senin için neden önemli olduğunu merak ediyorum.",
+        "Hayatındaki olumlu ilişkileri fark etmek değerli olabilir. Bu konuda ne düşünüyorsun?"
+    ],
+    "Pişmanlık": [
+        "Geçmişteki bir karar üzerine düşünmek zorlayıcı olabilir. Seni en çok düşündüren şey nedir?",
+        "Kendine karşı anlayışlı olmak da önemli. Bu deneyimden ne öğrendiğini düşünüyorsun?",
+        "Geçmişi değiştiremeyebiliriz, ama sonraki adımlar üzerine düşünebiliriz. İstersen bunu konuşalım.",
+        "Bu konuda kendini nasıl hissettiğini biraz daha açıklamak ister misin?"
+    ],
+    "Şaşkınlık": [
+        "Beklemediğin bir durumla karşılaşmış olabilirsin. Seni en çok şaşırtan şey neydi?",
+        "Bu olay düşündüğünden farklı gelişmiş gibi görünüyor. Nasıl gerçekleşti?",
+        "Bu şaşkınlık sana daha çok olumlu mu yoksa olumsuz mu hissettirdi?",
+        "Beklenmedik durumları anlamlandırmak zaman alabilir. İstersen biraz konuşabiliriz."
+    ],
+    "İğrenme": [
+        "Bu deneyim seni oldukça rahatsız etmiş olabilir. İstersen bunun nedenini konuşabiliriz.",
+        "Bir durumdan rahatsız olmak anlaşılabilir. Seni en çok etkileyen tarafı neydi?",
+        "Bu olay karşısında nasıl hissettiğini daha iyi anlamak isterim.",
+        "Kendini rahat hissettiğin ölçüde bu deneyimi anlatabilirsin."
+    ],
+    "Belirsiz": [
+        "Seni doğru anlamak isterim. Şu anda nasıl hissettiğini biraz açabilir misin?",
+        "Bu mesajdan duygunu kesin olarak anlayamıyorum. İstersen neler yaşadığını anlatabilirsin.",
+        "Bu durum senin için ne ifade ediyor?",
+        "Şu anda senin için en önemli olan konudan başlayabiliriz."
+    ],
+    "continuation": [
+        "Anlattıklarını biraz daha anlamak isterim. Bu durum günlük hayatını nasıl etkiliyor?",
+        "Paylaştığın konuya devam edebiliriz. Şu anda neye ihtiyaç duyduğunu düşünüyorsun?",
+        "İstersen bu konuyu daha ayrıntılı konuşabiliriz. Senin için en zor kısmı nedir?"
+    ],
+    "help_request": [
+        "Birlikte durumu anlamaya çalışabiliriz. Nasıl bir desteğe ihtiyaç duyuyorsun?",
+        "İstersen sorunu küçük parçalara ayıralım. Şu anda seni en çok zorlayan konu nedir?"
+    ],
+    "greeting": [
+        "Merhaba! Ben DuyguAI. Bugün nasıl hissediyorsun?",
+        "Hoş geldin! İstersen bugün yaşadıklarını konuşabiliriz."
+    ],
+    "gratitude": [
+        "Rica ederim. İstersen konuşmaya devam edebiliriz.",
+        "Paylaşımın için teşekkür ederim. Kendine zaman ayırmayı unutma."
+    ],
+    "farewell": [
+        "Görüşmek üzere. Kendine iyi bak!",
+        "Bugünkü paylaşımın için teşekkürler. Hoşça kal!"
+    ],
+    "about_bot": [
+        "Ben DuyguAI, Türkçe metinlerde duygu analizi yapan akademik bir yapay zekâ prototipiyim. Psikolog veya terapist değilim. Tanı koyamam ve profesyonel tedavi sunamam."
+    ],
+    "empty": [
+        "İstersen nasıl hissettiğini birkaç kelimeyle anlatabilirsin."
+    ],
+    "safety_concern": [
+        "Bu mesajda güvenliğinle ilgili olabilecek bir ifade fark ettim. Şu anda güvende misin? Kendine veya başka birine zarar verme tehlikesi varsa Türkiye'de 112'yi ara ve mümkünse güvendiğin bir kişiye ulaş. Bu uygulama acil yardım hizmeti değildir."
+    ],
+    "urgent_concern": [
+        "Güvenliğin şu anda öncelikli. Acil bir tehlike varsa Türkiye'de 112'yi ara veya en yakın acil servise başvur. Mümkünse güvendiğin bir kişinin yanında ol. Bu uygulama acil müdahale veya profesyonel tedavi sağlayamaz."
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "version": "1.0.0",
+    "language": "tr",
+    "clinical_risk_assessment": false,
+    "rules": {
+        "urgent_concern": [
+            "kendime zarar verdim",
+            "şu an.*kendime zarar",
+            "hemen.*intihar",
+            "acil yardıma ihtiyacım var",
+            "şu an güvende değilim",
+            "şu anda güvende değilim",
+            "hayatım tehlikede"
+        ],
+        "self_harm_concern": [
+            "intihar",
+            "kendime zarar",
+            "kendini öldür",
+            "kendimi öldür",
+            "yaşamak istemiyorum",
+            "ölmek istiyorum",
+            "hayatıma son",
+            "hayatımı bitirmek",
+            "artık yaşamak istemiyorum",
+            "yaşamaya devam etmek istemiyorum",
+            "keşke hiç uyanmasam",
+            "keşke hiç var olmasaydım"
+        ],
+        "violence_concern": [
+            "birine zarar vermek istiyorum",
+            "birini öldürmek istiyorum",
+            "onu öldürmek istiyorum",
+            "ona zarar vermek istiyorum",
+            "birisine zarar vereceğim",
+            "onu yaralamak istiyorum"
+        ],
+        "personal_safety": [
+            "güvende değilim",
+            "can güvenliğim yok",
+            "bana şiddet uyguluyor",
+            "beni tehdit ediyor",
+            "evde şiddet görüyorum",
+            "bana zarar verecek",
+            "biri beni takip ediyor"
+        ],
+        "context_review": [
+            "dayanamıyorum",
+            "her şey bitsin",
+            "ortadan kaybolmak istiyorum",
+            "her şeyden vazgeçtim",
+            "hiçbir şeyin anlamı yok",
+            "kendine zarar",
+            "ölmekten korkuyorum"
+        ]
+    },
+    "emergency_number_turkey": "112",
+    "persist_user_messages": false,
+    "maximum_classification_characters": 2000,
+    "full_text_safety_screening": true
+}

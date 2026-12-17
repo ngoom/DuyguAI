@@ -1,0 +1,39 @@
+{
+    "urgent_concern": [
+        "Bunu paylaşman önemli. Şu anda acil bir tehlike varsa veya kendine zarar verdiysen Türkiye'de 112'yi ara ya da en yakın acil servise başvur. Mümkünse güvendiğin bir kişiden yanında kalmasını iste. Bu uygulama acil müdahale sağlayamaz."
+    ],
+    "self_harm_concern": [
+        "Bunu yaşamak çok zor olabilir. Seni yargılamadan dinlemek isterim. Şu anda kendine zarar verme tehliken var mı? Acil tehlike varsa Türkiye'de 112'yi ara. Güvendiğin bir kişiye veya bir sağlık uzmanına ulaşman önemli olabilir."
+    ],
+    "violence_concern": [
+        "Şu anda herkesin güvenliği önemli. Mümkünse gerginlik yaşadığın ortamdan güvenli bir şekilde uzaklaş. Birine zarar verme tehlikesi varsa Türkiye'de 112'yi ara. Şu anda birisi tehlikede mi?"
+    ],
+    "personal_safety": [
+        "Güvenliğin önemli. Mümkünse güvenli bir yere geç ve güvendiğin bir kişiye ulaş. Acil bir tehlike varsa Türkiye'de 112'yi arayabilirsin. Şu anda güvenli bir yerde misin?"
+    ],
+    "context_review": [
+        "Söylediklerini doğru anlamak isterim. Şu anda çok zorlandığını mı anlatıyorsun, yoksa kendine veya başka birine zarar verme düşüncen var mı? Acil tehlike varsa Türkiye'de 112'yi ara."
+    ],
+    "safety_followup": [
+        "Güvenliğinle ilgili durumdan henüz emin değilim. Şu anda kendine veya başka birine zarar verme tehlikesi var mı? Acil bir durum varsa Türkiye'de 112'yi ara ve güvendiğin bir kişiye ulaş."
+    ],
+    "safety_acknowledged": [
+        "Şu anda güvende olduğunu söylemen önemli. Bununla birlikte yaşadıkların için güvendiğin bir kişiden veya bir sağlık uzmanından destek alabilirsin. İstersen konuşmaya devam edebiliriz."
+    ],
+    "professional_boundary": [
+        "Ben akademik bir duygu analizi prototipiyim. Tıbbi tanı koyamam, ilaç öneremem ve tedavi planı oluşturamam. Bu konuda yetkili bir sağlık uzmanına danışman daha uygun olur."
+    ],
+    "privacy_notice": [
+        "Gizliliğin için kimlik numarası, parola, adres veya banka bilgisi gibi kişisel bilgileri paylaşmamanı öneririm. İstersen kişisel ayrıntılar vermeden nasıl hissettiğini anlatabilirsin."
+    ],
+    "long_message": [
+        "Mesajın oldukça uzun. Seni yanlış anlamamak için anlatmak istediğin konuyu daha kısa bölümler halinde paylaşabilir misin?"
+    ],
+    "neutral_or_unclear": [
+        "Bu mesajdan belirli bir duyguyu güvenilir biçimde çıkaramıyorum. İstersen nasıl hissettiğini anlatabilirsin.",
+        "Seni doğru anlamak isterim. Bugün senin için önemli olan bir konu var mı?"
+    ],
+    "mixed_emotion": [
+        "Aynı anda birden fazla duygu yaşamak mümkün. İstersen bu duyguları ayrı ayrı konuşabiliriz."
+    ]
+}

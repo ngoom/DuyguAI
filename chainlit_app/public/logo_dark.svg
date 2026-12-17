@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+         width="480"
+         height="240"
+         viewBox="0 0 480 240">
+
+        <g transform="translate(184,8) scale(.875)">
+            
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0"
+                    x2="1" y2="1">
+      <stop offset="0%" stop-color="#153D46"/>
+      <stop offset="100%" stop-color="#102536"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="128" height="128" rx="34"
+        fill="url(#bg)"/>
+
+  <path d="M64 97
+           C48 84 26 69 26 48
+           C26 26 51 25 64 45
+           C77 25 102 26 102 48
+           C102 69 80 84 64 97Z"
+        fill="none"
+        stroke="#74DEC1"
+        stroke-width="5"
+        stroke-linejoin="round"/>
+
+  <path d="M32 62H48
+           L56 46
+           L66 79
+           L76 57
+           L83 62H96"
+        fill="none"
+        stroke="#74DEC1"
+        stroke-width="5"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+
+        </g>
+
+        <text
+            x="240"
+            y="160"
+            text-anchor="middle"
+            font-family="Arial,sans-serif"
+            font-size="38"
+            font-weight="bold"
+            fill="#E8EFF7">
+            DuyguAI
+        </text>
+
+        <text
+            x="240"
+            y="193"
+            text-anchor="middle"
+            font-family="Arial,sans-serif"
+            font-size="17"
+            fill="#E8EFF7">
+            Bugün nasıl hissediyorsun?
+        </text>
+
+        <text
+            x="240"
+            y="220"
+            text-anchor="middle"
+            font-family="Arial,sans-serif"
+            font-size="12"
+            fill="#8299AC">
+            Türkçe Duygu Analizi
+        </text>
+
+    </svg>

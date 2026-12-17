@@ -1,0 +1,33 @@
+{
+    "num_labels": 8,
+    "label2id": {
+        "igrenme": 0,
+        "korku": 1,
+        "minnet": 2,
+        "pismanlik": 3,
+        "mutluluk": 4,
+        "ofke": 5,
+        "saskinlik": 6,
+        "uzuntu": 7
+    },
+    "id2label": {
+        "0": "igrenme",
+        "1": "korku",
+        "2": "minnet",
+        "3": "pismanlik",
+        "4": "mutluluk",
+        "5": "ofke",
+        "6": "saskinlik",
+        "7": "uzuntu"
+    },
+    "turkish_labels": {
+        "igrenme": "İğrenme",
+        "korku": "Korku",
+        "minnet": "Minnet",
+        "pismanlik": "Pişmanlık",
+        "mutluluk": "Mutluluk",
+        "ofke": "Öfke",
+        "saskinlik": "Şaşkınlık",
+        "uzuntu": "Üzüntü"
+    }
+}
